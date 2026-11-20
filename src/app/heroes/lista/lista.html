@@ -1,0 +1,34 @@
+<h3>Lista de héroes</h3>
+
+<button class="btn btn-outline-danger" (click)="eliminaUltimoHeroe()">
+  Borrar último héroe
+</button>
+
+<!-- <h3 *ngIf="heroeEliminado; else nadaQueBorrar">Héroe eliminado: <small class="text-danger">{{ heroeEliminado }}</small></h3> -->
+<!-- <h3 *ngIf="!heroeEliminado">Ningún héroe eliminado</h3> -->
+<!-- <ng-template #nadaQueBorrar><h3>Ningún héroe eliminado</h3></ng-template> -->
+
+
+@if (heroeEliminado) {
+  <h3>Héroe eliminado: <small class="text-danger">{{ heroeEliminado }}</small></h3>
+} @else {
+  <h3>Ningún héroe eliminado</h3>
+}
+
+<!-- <h3 *ngIf="heroeEliminado; else nadaQueBorrar">Héroe eliminado: <small class="text-danger">{{ heroeEliminado }}</small></h3> -->
+<!-- <h3 *ngIf="!heroeEliminado">Ningún héroe eliminado</h3> -->
+<!-- <ng-template #nadaQueBorrar><h3>Ningún héroe eliminado</h3></ng-template> -->
+
+
+<ul class="mt-2 list-group">
+<!--
+  <li class="list-group-item">Goku</li>
+  <li class="list-group-item">Vegeta</li>
+  <li class="list-group-item">Gohan</li>
+  <li class="list-group-item">Piccolo</li> -->
+  <!-- <li *ngFor="let nombre of nombreHeroes"  class="list-group-item">{{ nombre }}</li> -->
+  @for (nombre of nombreHeroes; track nombre) {
+    <li class="list-group-item">{{ nombre }}</li>
+  }
+
+</ul>

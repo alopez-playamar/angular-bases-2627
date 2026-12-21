@@ -1,0 +1,13 @@
+<h1 class="text-center">DBZ Main Pages</h1>
+<hr>
+
+<div class="row">
+  <div class="col">
+    <dbz-lista [listaPersonajes]="personajes" (onDeletePersonaje)="onDeletePersonaje($event)"></dbz-lista>
+  </div>
+
+  <div class="col">
+    <dbz-add-personaje (onNewPersonaje)="onNewPersonaje($event)"></dbz-add-personaje>
+  </div>
+</div>
+

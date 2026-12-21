@@ -1,16 +1,15 @@
 // Angular
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 
 // Módulos
 import { ContadorModule } from './contador/contador.module';
+import { HeroesModule } from './heroes/heroes-module';
+import { DbzModule } from './dbz/dbz-module';
 
 // Componentes
-import { Heroe } from './heroes/heroe/heroe';
-import { Lista } from './heroes/lista/lista';
 
 @Component({
-  imports: [RouterOutlet, Heroe, Lista, ContadorModule],
+  imports: [ContadorModule, HeroesModule, DbzModule],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

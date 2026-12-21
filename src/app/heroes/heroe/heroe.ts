@@ -1,11 +1,10 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
 
 @Component({
-  imports: [CommonModule],
   selector: 'app-heroe',
   styleUrl: './heroe.css',
   templateUrl: './heroe.html',
+  standalone: false,
 })
 export class Heroe {
 
